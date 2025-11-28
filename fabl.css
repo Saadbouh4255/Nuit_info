@@ -1,0 +1,99 @@
+/* App.css */
+body {
+  background-color: #2c3e50;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.login-container {
+  background-color: #f0f0f0;
+  border: 3px solid red; /* Bordure agressive */
+  width: 450px;
+  padding: 30px;
+  font-family: "Courier New", monospace;
+  box-shadow: 15px 15px 0px #000; /* Ombre "Brutaliste" */
+  text-align: left;
+}
+
+h2 {
+  text-align: center;
+  color: #333;
+  text-transform: uppercase;
+  letter-spacing: -2px;
+}
+
+label {
+  font-weight: bold;
+  font-size: 14px;
+  display: block;
+  margin-bottom: 5px;
+}
+
+/* Le champ email qui clignote */
+.input-email {
+  width: 95%;
+  padding: 10px;
+  border: 2px solid;
+  font-family: monospace;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.warning-text {
+  color: red;
+  font-weight: bold;
+  font-size: 11px;
+  margin-top: 5px;
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  50% { opacity: 0; }
+}
+
+/* Clavier virtuel */
+.virtual-keyboard {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr); /* 8 boutons par ligne */
+  gap: 3px;
+  margin-top: 10px;
+  user-select: none; /* Empêche de sélectionner le texte des boutons */
+}
+
+.key-btn {
+  background: #e0e0e0;
+  border: 1px outset white;
+  padding: 8px 0;
+  cursor: crosshair; /* Curseur difficile */
+  font-size: 12px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.key-btn:active {
+  background: red;
+  color: white;
+  border-style: inset;
+}
+
+/* Le leurre visuel (Faux bouton valider) */
+.fake-primary-btn {
+  width: 100%;
+  padding: 15px;
+  background-color: #28a745; /* Vert confiance */
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  border: none;
+  margin-top: 25px;
+  cursor: pointer;
+  box-shadow: 0 4px #1e7e34;
+}
+
+.fake-primary-btn:active {
+  box-shadow: 0 2px #1e7e34;
+  transform: translateY(2px);
+}
