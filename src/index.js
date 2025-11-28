@@ -1,14 +1,13 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import 'bootstrap/dist/css/bootstrap.min.css';
-import Navigation from './react_projet/PI/navigation.jsx';
+
 import './index.css';
-import Furuit from './react_projet/PI/index.jsx';
-import App from './App';
+
 import reportWebVitals from './reportWebVitals';
-import ProductList from './react_projet/Tp/ProductList.jsx';
-import AuthForm from './react_projet/PI/connexion.jsx';
-import BadLogin from './react_projet/Tp/fablsite.jsx';
+
+
+import BadLogin from './fablsite.jsx';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 
